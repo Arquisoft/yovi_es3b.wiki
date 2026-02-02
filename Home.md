@@ -9,12 +9,8 @@
 ## Decisions made :
 * All the commits and issues must be done in English.
 * Use of tags to make clear the priority or the type of issue that has been opened.
-
+* Assigned reviewers for pull request:
+**a
 ## Issues:
 * [All the members of the group must take a look to the project. ](https://github.com//Arquisoft/yovi_es3b/issues/1)
 * [All the members of the group must take a look to frameworks and languages of the project.](https://github.com/Arquisoft/yovi_es3b/issues/2)
-
-
-
-
-
