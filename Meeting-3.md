@@ -6,10 +6,8 @@ Participants:
 * Pablo Hevia Fernández
 * David López Araujo
 * Alejandro González Álvarez
-
 ***
-Decisions made:
-
-
+We were able to deploy the draft of the technical documentation.
 ***
 Issues:
+* [Deployment of 1st deliverable](url)
