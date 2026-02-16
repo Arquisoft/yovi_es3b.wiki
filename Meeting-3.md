@@ -10,4 +10,4 @@ Participants:
 We were able to deploy the draft of the technical documentation.
 ***
 Issues:
-* [Deployment of 1st deliverable](url)
+* [Deployment of 1st deliverable](https://github.com/Arquisoft/yovi_es3b/issues/9)
