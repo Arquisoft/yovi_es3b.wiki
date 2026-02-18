@@ -9,5 +9,8 @@ Participants:
 ***
 Decisions made:
 * We are gonna use MongoDb as the data base for the web.
-* We decided to use Firebase as the tool to implement all the part that involves login/signup etc.
-* 
+* We decided to use Microsoft Azure as cloud provider.
+***
+Issues:
+* [Creation of the users database in MongoDb](https://github.com/Arquisoft/yovi_es3b/issues/15)
+* [Join the gamey module with the webapp](https://github.com/Arquisoft/yovi_es3b/issues/16)
