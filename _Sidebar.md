@@ -8,4 +8,4 @@
 - [21-02-2026](https://github.com/Arquisoft/yovi_es3b/wiki/Meeting-4)
 
 # Architectural choices
--[Elección de la base de datos](https://github.com/Arquisoft/yovi_es3b/wiki/AD-1)
+-[Elección de la base de datos](https://github.com/Arquisoft/yovi_es3b/wiki/AD%E2%80%901)
