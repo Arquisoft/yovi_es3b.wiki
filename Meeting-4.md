@@ -8,7 +8,7 @@ Participants:
 * Alejandro González Álvarez
 ***
 Decisions made:
-* We are gonna use MongoDb as the data base for the web.
+* [We are gonna use MongoDb as the data base for the web.](https://github.com/Arquisoft/yovi_es3b/wiki/AD%E2%80%901)
 * We decided to use Microsoft Azure as cloud provider.
 ***
 Issues:
