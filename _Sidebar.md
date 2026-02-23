@@ -7,7 +7,7 @@
 
 - [18-02-2026](https://github.com/Arquisoft/yovi_es3b/wiki/Meeting-4)
 
--[23-02-2026](https://github.com/Arquisoft/yovi_es3b/wiki/Meeting-5)
+- [23-02-2026](https://github.com/Arquisoft/yovi_es3b/wiki/Meeting-5)
 
 # Architectural choices
 -[Database selection](https://github.com/Arquisoft/yovi_es3b/wiki/AD%E2%80%901)
