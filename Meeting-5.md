@@ -1,4 +1,4 @@
-# DATE 16/02/2026
+# DATE 23/02/2026
 
 ***
 Participants:
@@ -7,3 +7,8 @@ Participants:
 * David López Araujo
 * Alejandro González Álvarez
 ***
+
+We tried to fix the deployment and the test that checks in that procces.
+
+Issues created: 
+* 
