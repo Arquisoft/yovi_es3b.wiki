@@ -15,6 +15,6 @@
 
 -[Database selection](https://github.com/Arquisoft/yovi_es3b/wiki/AD%E2%80%901)
 
-[Cloud infraestrcture selection](https://github.com/Arquisoft/yovi_es3b/wiki/AD%E2%80%902)
+[Cloud infraestructure selection](https://github.com/Arquisoft/yovi_es3b/wiki/AD%E2%80%902)
 
 # Window prototypes
