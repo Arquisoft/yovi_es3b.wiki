@@ -12,6 +12,7 @@ Decisions made:
 * We decided to internationalize the application.
 ***
 Issues:
+* [Make window prototypes for the app](https://github.com/Arquisoft/yovi_es3b/issues/64)
 * [Documentation draft: 6 Runtime View](https://github.com/Arquisoft/yovi_es3b/issues/43)
 * [Documentation draft: 10](https://github.com/Arquisoft/yovi_es3b/issues/44)
 * [Create an entry in the wiki for firebase](https://github.com/Arquisoft/yovi_es3b/issues/47)
