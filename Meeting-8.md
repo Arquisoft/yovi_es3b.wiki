@@ -26,6 +26,7 @@ Issues:
 * [Make more variants of game Y](https://github.com/Arquisoft/yovi_es3b/issues/57)
 * [Review documentation](https://github.com/Arquisoft/yovi_es3b/issues/58)
 * [Make test to reach the sonarcloud breakpoint](https://github.com/Arquisoft/yovi_es3b/issues/59)
+* [Complete the documentation of the API](https://github.com/Arquisoft/yovi_es3b/issues/60)
 * [Make the hard mode harder](https://github.com/Arquisoft/yovi_es3b/issues/61)
 * [Fix diagrams from documentation](https://github.com/Arquisoft/yovi_es3b/issues/62)
 * [Start to internationalize the application](https://github.com/Arquisoft/yovi_es3b/issues/63)
