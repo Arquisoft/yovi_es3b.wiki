@@ -28,3 +28,4 @@ Issues:
 * [Make test to reach the sonarcloud breakpoint](https://github.com/Arquisoft/yovi_es3b/issues/59)
 * [Make the hard mode harder](https://github.com/Arquisoft/yovi_es3b/issues/61)
 * [Fix diagrams from documentation](https://github.com/Arquisoft/yovi_es3b/issues/62)
+* [Start to internationalize the application](https://github.com/Arquisoft/yovi_es3b/issues/63)
