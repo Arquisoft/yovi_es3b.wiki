@@ -13,6 +13,7 @@
 - [09-03-2026](https://github.com/Arquisoft/yovi_es3b/wiki/Meeting-7)
 - [16-03-2026](https://github.com/Arquisoft/yovi_es3b/wiki/Meeting-8)
 - [23-03-2026](https://github.com/Arquisoft/yovi_es3b/wiki/Meeting-9)
+- [06-04-2026](https://github.com/Arquisoft/yovi_es3b/wiki/Meeting-10)
 
 # Architectural choices
 
